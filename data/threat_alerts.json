@@ -1,0 +1,202 @@
+[
+  {
+    "id": "certin-upi-collect-2025",
+    "title_en": "CERT-In & NPCI Advisory: Fake UPI Collect Requests & QR Code Scams",
+    "title_kn": "CERT-In ಮತ್ತು NPCI ಸಲಹೆ: ನಕಲಿ UPI ಕಲೆಕ್ಟ್ ವಿನಂತಿಗಳು ಮತ್ತು QR ಕೋಡ್ ವಂಚನೆಗಳು",
+    "description_en": "Fraudsters are sending fake 'UPI Collect' requests disguised as cashback, refunds, or OLX/marketplace payments. Entering your UPI PIN to 'receive' money actually debits your bank account.",
+    "description_kn": "ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್, ಮರುಪಾವತಿ ಅಥವಾ ಆನ್‌ಲೈನ್ ಮಾರಾಟದ ಹೆಸರಿನಲ್ಲಿ ವಂಚಕರು ನಕಲಿ 'UPI ಕಲೆಕ್ಟ್' ವಿನಂತಿಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದಾರೆ. ಹಣ ಪಡೆಯಲು UPI ಪಿನ್ ನಮೂದಿಸಿದರೆ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ.",
+    "category": "UPI and Banking Fraud",
+    "severity": "Critical",
+    "published_date": "2025-11-18",
+    "source": "CERT-In / NPCI",
+    "url": "https://www.cert-in.org.in/",
+    "precautions_en": [
+      "Never enter your UPI PIN to receive money.",
+      "Verify the sender's VPA and transaction type before approving any request.",
+      "Report unauthorized transactions immediately on 1930 or cybercrime.gov.in."
+    ],
+    "precautions_kn": [
+      "ಹಣವನ್ನು ಪಡೆಯಲು ಎಂದಿಗೂ ನಿಮ್ಮ UPI ಪಿನ್ ನಮೂದಿಸಬೇಡಿ.",
+      "ಯಾವುದೇ ವಿನಂತಿಯನ್ನು ಅನುಮೋದಿಸುವ ಮೊದಲು ಕಳುಹಿಸುವವರ VPA ಮತ್ತು ವಹಿವಾಟಿನ ಪ್ರಕಾರವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "ಅನಧಿಕೃತ ವಹಿವಾಟುಗಳನ್ನು ತಕ್ಷಣವೇ 1930 ಅಥವಾ cybercrime.gov.in ನಲ್ಲಿ ವರದಿ ಮಾಡಿ."
+    ],
+    "protect_yourself_en": "1. Disable auto-pay for unknown merchants in your UPI app.\n2. Set a lower daily UPI transaction limit for everyday use.\n3. Never scan a QR code sent by a stranger to receive a payment.",
+    "protect_yourself_kn": "1. ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಪರಿಚಿತ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಆಟೋ-ಪೇ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ.\n2. ದೈನಂದಿನ ಬಳಕೆಗೆ ಕಡಿಮೆ UPI ವಹಿವಾಟು ಮಿತಿಯನ್ನು ಹೊಂದಿಸಿ.\n3. ಹಣ ಪಡೆಯಲು ಅಪರಿಚಿತರು ಕಳುಹಿಸಿದ QR ಕೋಡ್ ಅನ್ನು ಎಂದಿಗೂ ಸ್ಕ್ಯಾನ್ ಮಾಡಬೇಡಿ.",
+    "verified": true
+  },
+  {
+    "id": "i4c-digital-arrest-2025",
+    "title_en": "I4C Cybercrime Alert: 'Digital Arrest' & Fake Police Video Call Scams",
+    "title_kn": "I4C ಸೈಬರ್ ಕ್ರೈಮ್ ಎಚ್ಚರಿಕೆ: 'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್' ಮತ್ತು ನಕಲಿ ಪೊಲೀಸ್ ವಿಡಿಯೋ ಕರೆ ವಂಚನೆ",
+    "description_en": "Scammers impersonate CBI, Police, or Customs officers over WhatsApp/Skype video calls, claiming your Aadhaar or parcel is linked to illegal goods, and demand money to 'clear' your name.",
+    "description_kn": "ವಂಚಕರು WhatsApp/Skype ವಿಡಿಯೋ ಕರೆಗಳ ಮೂಲಕ CBI, ಪೊಲೀಸ್ ಅಥವಾ ಕಸ್ಟಮ್ಸ್ ಅಧಿಕಾರಿಗಳಂತೆ ನಟಿಸಿ, ನಿಮ್ಮ ಆಧಾರ್ ಅಥವಾ ಪಾರ್ಸೆಲ್ ಅಕ್ರಮ ವಸ್ತುಗಳಿಗೆ ಲಿಂಕ್ ಆಗಿದೆ ಎಂದು ಹೆದರಿಸಿ ಹಣ ಸುಲಿಗೆ ಮಾಡುತ್ತಿದ್ದಾರೆ.",
+    "category": "Phishing and OTP Scams",
+    "severity": "Critical",
+    "published_date": "2025-12-02",
+    "source": "I4C (Indian Cybercrime Coordination Centre)",
+    "url": "https://cybercrime.gov.in/",
+    "precautions_en": [
+      "Indian law enforcement agencies never conduct 'Digital Arrests' over video calls.",
+      "Do not transfer money to 'safe accounts' or 'verification accounts'.",
+      "Disconnect the call and verify with your local police station."
+    ],
+    "precautions_kn": [
+      "ಭಾರತೀಯ ಪೊಲೀಸ್ ಅಥವಾ ತನಿಖಾ ಸಂಸ್ಥೆಗಳು ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ 'ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್' ಮಾಡುವುದಿಲ್ಲ.",
+      "'ಸುರಕ್ಷಿತ ಖಾತೆ' ಅಥವಾ 'ಪರಿಶೀಲನಾ ಖಾತೆ'ಗಳಿಗೆ ಹಣವನ್ನು ವರ್ಗಾಯಿಸಬೇಡಿ.",
+      "ಕರೆಯನ್ನು ಕಡಿತಗೊಳಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸ್ಥಳೀಯ ಪೊಲೀಸ್ ಠಾಣೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+    ],
+    "protect_yourself_en": "1. Block unknown international or VoIP numbers calling with threats.\n2. Never share Aadhaar, PAN, or bank details on video calls.\n3. Dial 1930 immediately if you are pressured to transfer funds.",
+    "protect_yourself_kn": "1. ಬೆದರಿಕೆ ಹಾಕುವ ಅಪರಿಚಿತ ಅಂತರರಾಷ್ಟ್ರೀಯ ಅಥವಾ VoIP ಸಂಖ್ಯೆಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡಿ.\n2. ವಿಡಿಯೋ ಕರೆಗಳಲ್ಲಿ ಆಧಾರ್, ಪ್ಯಾನ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.\n3. ಹಣ ವರ್ಗಾಯಿಸಲು ಒತ್ತಡ ಹೇರಿದರೆ ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ.",
+    "verified": true
+  },
+  {
+    "id": "pib-deepfake-voice-2025",
+    "title_en": "AI & Deepfake Voice Cloning Scams Targeting Families",
+    "title_kn": "ಕುಟುಂಬಗಳನ್ನು ಗುರಿಯಾಗಿಸುವ AI ಮತ್ತು ಡೀಪ್‌ಫೇಕ್ ಧ್ವನಿ ಕ್ಲೋನಿಂಗ್ ವಂಚನೆಗಳು",
+    "description_en": "Cybercriminals use AI voice cloning from short social media clips to mimic relatives in distress, requesting urgent UPI transfers for medical or travel emergencies.",
+    "description_kn": "ಸೈಬರ್ ಅಪರಾಧಿಗಳು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮದ ವೀಡಿಯೊಗಳಿಂದ AI ಧ್ವನಿ ಕ್ಲೋನಿಂಗ್ ಬಳಸಿ ಸಂಬಂಧಿಕರಂತೆ ನಟಿಸಿ, ತುರ್ತು ವೈದ್ಯಕೀಯ ಅಥವಾ ಪ್ರಯಾಣದ ನೆಪದಲ್ಲಿ ಹಣ ಕೇಳುತ್ತಿದ್ದಾರೆ.",
+    "category": "AI and Deepfake Scams",
+    "severity": "High",
+    "published_date": "2025-10-24",
+    "source": "PIB Fact Check / I4C",
+    "url": "https://pib.gov.in/",
+    "precautions_en": [
+      "Always call the person back on their known, saved phone number.",
+      "Establish a family 'safe word' for genuine emergencies.",
+      "Be skeptical of urgent money requests from new numbers."
+    ],
+    "precautions_kn": [
+      "ಯಾವಾಗಲೂ ಆ ವ್ಯಕ್ತಿಯ ಹಳೆಯ, ಸೇವ್ ಮಾಡಿದ ಫೋನ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "ನಿಜವಾದ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳಿಗಾಗಿ ಕುಟುಂಬದ 'ಸೇಫ್ ವರ್ಡ್' ಅನ್ನು ನಿಗದಿಪಡಿಸಿ.",
+      "ಹೊಸ ಸಂಖ್ಯೆಗಳಿಂದ ಬರುವ ತುರ್ತು ಹಣದ ವಿನಂತಿಗಳ ಬಗ್ಗೆ ಎಚ್ಚರದಿಂದಿರಿ."
+    ],
+    "protect_yourself_en": "1. Limit public access to your voice/video clips on social media.\n2. Verify any emergency request via a secondary channel.\n3. Educate elderly family members about AI voice scams.",
+    "protect_yourself_kn": "1. ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮದಲ್ಲಿ ನಿಮ್ಮ ಧ್ವನಿ/ವೀಡಿಯೊ ಕ್ಲಿಪ್‌ಗಳ ಸಾರ್ವಜನಿಕ ಪ್ರವೇಶವನ್ನು ಮಿತಿಗೊಳಿಸಿ.\n2. ಯಾವುದೇ ತುರ್ತು ವಿನಂತಿಯನ್ನು ಮತ್ತೊಂದು ಮಾರ್ಗದ ಮೂಲಕ ಪರಿಶೀಲಿಸಿ.\n3. ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ AI ಧ್ವನಿ ವಂಚನೆಗಳ ಬಗ್ಗೆ ಅರಿವು ಮೂಡಿಸಿ.",
+    "verified": true
+  },
+  {
+    "id": "certin-fake-apk-2025",
+    "title_en": "CERT-In Warning: Malicious '.apk' Files Shared via WhatsApp (RTO Challan / Wedding Invite)",
+    "title_kn": "CERT-In ಎಚ್ಚರಿಕೆ: WhatsApp ಮೂಲಕ ಹರಡುವ ನಕಲಿ '.apk' ಫೈಲ್‌ಗಳು (RTO ಚಲನ್ / ಮದುವೆ ಆಮಂತ್ರಣ)",
+    "description_en": "Attackers distribute trojanized Android APK files disguised as RTO e-Challan notices, bank KYC updates, or wedding invitations. Installing them steals SMS OTPs and banking credentials.",
+    "description_kn": "ದಾಳಿಕೋರರು RTO ಇ-ಚಲನ್, ಬ್ಯಾಂಕ್ KYC ಅಪ್‌ಡೇಟ್ ಅಥವಾ ಮದುವೆ ಆಮಂತ್ರಣದ ಹೆಸರಿನಲ್ಲಿ ದುರುದ್ದೇಶಪೂರಿತ Android APK ಫೈಲ್‌ಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದಾರೆ. ಇವುಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದರೆ SMS OTP ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಕಳುವಾಗುತ್ತವೆ.",
+    "category": "Fake APK Applications",
+    "severity": "Critical",
+    "published_date": "2025-12-10",
+    "source": "CERT-In",
+    "url": "https://www.cert-in.org.in/",
+    "precautions_en": [
+      "Never install APK files received via WhatsApp, Telegram, or SMS.",
+      "Only download apps from the official Google Play Store.",
+      "Disable 'Install unknown apps' in Android settings."
+    ],
+    "precautions_kn": [
+      "WhatsApp, Telegram ಅಥವಾ SMS ಮೂಲಕ ಬರುವ APK ಫೈಲ್‌ಗಳನ್ನು ಎಂದಿಗೂ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ.",
+      "ಅಧಿಕೃತ Google Play Store ನಿಂದ ಮಾತ್ರ ಆ್ಯಪ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+      "Android ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ 'Install unknown apps' ಆಯ್ಕೆಯನ್ನು ಆಫ್ ಮಾಡಿ."
+    ],
+    "protect_yourself_en": "1. Turn on Google Play Protect in Play Store settings.\n2. If you installed a suspicious APK, switch to Airplane Mode immediately and uninstall it.\n3. Change your banking passwords and check for unauthorized SMS forwarding.",
+    "protect_yourself_kn": "1. Play Store ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Google Play Protect ಅನ್ನು ಆನ್ ಮಾಡಿ.\n2. ಸಂಶಯಾಸ್ಪದ APK ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ್ದರೆ, ತಕ್ಷಣ ಏರ್‌ಪ್ಲೇನ್ ಮೋಡ್ ಆನ್ ಮಾಡಿ ಅದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ.\n3. ನಿಮ್ಮ ಬ್ಯಾಂಕಿಂಗ್ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಿ ಮತ್ತು ಅನಧಿಕೃತ SMS ಫಾರ್ವರ್ಡಿಂಗ್ ಪರಿಶೀಲಿಸಿ.",
+    "verified": true
+  },
+  {
+    "id": "certin-social-hijack-2025",
+    "title_en": "Social Media Account Takeover via Fake Copyright & 'Vote for Me' Links",
+    "title_kn": "ನಕಲಿ ಕಾಪಿರೈಟ್ ಮತ್ತು 'ವೋಟ್ ಮಾಡಿ' ಲಿಂಕ್‌ಗಳ ಮೂಲಕ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಖಾತೆ ಹ್ಯಾಕಿಂಗ್",
+    "description_en": "Hackers send phishing links on Instagram and WhatsApp claiming copyright violations or asking you to vote in a contest, tricking users into entering their login credentials and 2FA codes.",
+    "description_kn": "ಹ್ಯಾಕರ್‌ಗಳು Instagram ಮತ್ತು WhatsApp ನಲ್ಲಿ ಕಾಪಿರೈಟ್ ಉಲ್ಲಂಘನೆ ಅಥವಾ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಮತ ಚಲಾಯಿಸುವಂತೆ ನಕಲಿ ಲಿಂಕ್‌ಗಳನ್ನು ಕಳುಹಿಸಿ ಲಾಗಿನ್ ವಿವರಗಳು ಮತ್ತು 2FA ಕೋಡ್‌ಗಳನ್ನು ಕದಿಯುತ್ತಿದ್ದಾರೆ.",
+    "category": "Social Media Hacking",
+    "severity": "High",
+    "published_date": "2025-09-15",
+    "source": "Cybercrime.gov.in",
+    "url": "https://cybercrime.gov.in/",
+    "precautions_en": [
+      "Enable app-based Two-Factor Authentication (2FA) on all social accounts.",
+      "Never enter your password on links sent via DMs.",
+      "Check 'Active Sessions' in your account settings regularly."
+    ],
+    "precautions_kn": [
+      "ಎಲ್ಲಾ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಖಾತೆಗಳಲ್ಲಿ ಆ್ಯಪ್ ಆಧಾರಿತ Two-Factor Authentication (2FA) ಸಕ್ರಿಯಗೊಳಿಸಿ.",
+      "DM ಮೂಲಕ ಬರುವ ಲಿಂಕ್‌ಗಳಲ್ಲಿ ಎಂದಿಗೂ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಬೇಡಿ.",
+      "ನಿಮ್ಮ ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ 'Active Sessions' ಅನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ."
+    ],
+    "protect_yourself_en": "1. Use a unique, strong password for each social media platform.\n2. Revoke access to unknown third-party apps.\n3. Warn friends immediately if your account is compromised.",
+    "protect_yourself_kn": "1. ಪ್ರತಿ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಖಾತೆಗೂ ವಿಭಿನ್ನ ಮತ್ತು ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ.\n2. ಅಪರಿಚಿತ ಥರ್ಡ್-ಪಾರ್ಟಿ ಆ್ಯಪ್‌ಗಳ ಪ್ರವೇಶವನ್ನು ರದ್ದುಗೊಳಿಸಿ.\n3. ನಿಮ್ಮ ಖಾತೆ ಹ್ಯಾಕ್ ಆದರೆ ತಕ್ಷಣ ಸ್ನೇಹಿತರಿಗೆ ಎಚ್ಚರಿಕೆ ನೀಡಿ.",
+    "verified": true
+  },
+  {
+    "id": "uidai-identity-theft-2025",
+    "title_en": "Aadhaar Biometric & SIM Swap Identity Theft Advisory",
+    "title_kn": "ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ ಮತ್ತು ಸಿಮ್ ಸ್ವಾಪ್ ಗುರುತು ಕಳ್ಳತನದ ಸಲಹೆ",
+    "description_en": "Fraudsters misuse leaked Aadhaar/PAN details to issue duplicate SIM cards (SIM Swap) or perform unauthorized AePS (Aadhaar Enabled Payment System) withdrawals.",
+    "description_kn": "ವಂಚಕರು ಸೋರಿಕೆಯಾದ ಆಧಾರ್/ಪ್ಯಾನ್ ವಿವರಗಳನ್ನು ಬಳಸಿ ನಕಲಿ ಸಿಮ್ ಕಾರ್ಡ್ ಪಡೆಯುವುದು (SIM Swap) ಅಥವಾ ಅನಧಿಕೃತ AePS ಹಣ ಹಿಂಪಡೆಯುವಿಕೆಯನ್ನು ಮಾಡುತ್ತಿದ್ದಾರೆ.",
+    "category": "Identity Theft",
+    "severity": "High",
+    "published_date": "2025-08-29",
+    "source": "UIDAI / CERT-In",
+    "url": "https://uidai.gov.in/",
+    "precautions_en": [
+      "Lock your Aadhaar biometrics using the mAadhaar app or myAadhaar portal.",
+      "Use Masked Aadhaar when sharing ID proofs with hotels or private agencies.",
+      "Contact your telecom provider immediately if your mobile network suddenly drops."
+    ],
+    "precautions_kn": [
+      "mAadhaar ಆ್ಯಪ್ ಅಥವಾ myAadhaar ಪೋರ್ಟಲ್ ಬಳಸಿ ನಿಮ್ಮ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ಸ್ ಅನ್ನು ಲಾಕ್ ಮಾಡಿ.",
+      "ಹೋಟೆಲ್ ಅಥವಾ ಖಾಸಗಿ ಸಂಸ್ಥೆಗಳಿಗೆ ಗುರುತಿನ ಚೀಟಿ ನೀಡುವಾಗ Masked Aadhaar ಬಳಸಿ.",
+      "ನಿಮ್ಮ ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ಹಠಾತ್ತನೆ ಕಡಿತಗೊಂಡರೆ ತಕ್ಷಣ ಟೆಲಿಕಾಂ ಕಂಪನಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    ],
+    "protect_yourself_en": "1. Enable Biometric Lock in mAadhaar.\n2. Check your Aadhaar authentication history periodically.\n3. Use TAFCOP (sancharsaathi.gov.in) to verify mobile numbers registered in your name.",
+    "protect_yourself_kn": "1. mAadhaar ನಲ್ಲಿ ಬಯೋಮೆಟ್ರಿಕ್ ಲಾಕ್ ಸಕ್ರಿಯಗೊಳಿಸಿ.\n2. ನಿಮ್ಮ ಆಧಾರ್ ದೃಢೀಕರಣ ಇತಿಹಾಸವನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ.\n3. ನಿಮ್ಮ ಹೆಸರಿನಲ್ಲಿರುವ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲು TAFCOP (sancharsaathi.gov.in) ಬಳಸಿ.",
+    "verified": true
+  },
+  {
+    "id": "certin-ransomware-2025",
+    "title_en": "CERT-In Advisory: Akira & LockBit Ransomware Targeting SMEs & Individuals",
+    "title_kn": "CERT-In ಸಲಹೆ: ಸಣ್ಣ ಉದ್ಯಮಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ಗುರಿಯಾಗಿಸುವ ರಾನ್ಸಮ್‌ವೇರ್",
+    "description_en": "Ransomware variants spread via cracked software downloads, malicious email attachments, and unpatched VPNs, encrypting personal and business files and demanding ransom.",
+    "description_kn": "ಕ್ರ್ಯಾಕ್ಡ್ ಸಾಫ್ಟ್‌ವೇರ್, ದುರುದ್ದೇಶಪೂರಿತ ಇಮೇಲ್ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್‌ಗಳು ಮತ್ತು ಅಪ್‌ಡೇಟ್ ಆಗದ VPN ಗಳ ಮೂಲಕ ರಾನ್ಸಮ್‌ವೇರ್ ಹರಡಿ ಫೈಲ್‌ಗಳನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿ ಹಣಕ್ಕೆ ಬೇಡಿಕೆ ಇಡುತ್ತಿದೆ.",
+    "category": "Ransomware and Malware",
+    "severity": "High",
+    "published_date": "2025-11-05",
+    "source": "CERT-In",
+    "url": "https://www.cert-in.org.in/",
+    "precautions_en": [
+      "Avoid downloading pirated or cracked software and keygens.",
+      "Keep Windows/macOS and antivirus definitions up to date.",
+      "Maintain offline or cloud backups of critical files."
+    ],
+    "precautions_kn": [
+      "ಪೈರೇಟೆಡ್ ಅಥವಾ ಕ್ರ್ಯಾಕ್ಡ್ ಸಾಫ್ಟ್‌ವೇರ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+      "Windows/macOS ಮತ್ತು ಆಂಟಿವೈರಸ್ ಅನ್ನು ನಿಯಮಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.",
+      "ಪ್ರಮುಖ ಫೈಲ್‌ಗಳ ಆಫ್‌ಲೈನ್ ಅಥವಾ ಕ್ಲೌಡ್ ಬ್ಯಾಕಪ್ ಇಟ್ಟುಕೊಳ್ಳಿ."
+    ],
+    "protect_yourself_en": "1. Follow the 3-2-1 backup rule (3 copies, 2 media types, 1 offsite).\n2. Never pay the ransom; it does not guarantee file recovery.\n3. Disconnect infected devices from Wi-Fi/LAN immediately.",
+    "protect_yourself_kn": "1. 3-2-1 ಬ್ಯಾಕಪ್ ನಿಯಮವನ್ನು ಪಾಲಿಸಿ.\n2. ಎಂದಿಗೂ ಹಣ (ransom) ಪಾವತಿಸಬೇಡಿ.\n3. ಸೋಂಕಿತ ಸಾಧನವನ್ನು ತಕ್ಷಣವೇ Wi-Fi/LAN ನಿಂದ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ.",
+    "verified": true
+  },
+  {
+    "id": "cisa-data-breach-2025",
+    "title_en": "Credential Stuffing & Third-Party Data Breach Risks",
+    "title_kn": "ಪಾಸ್‌ವರ್ಡ್ ಸೋರಿಕೆ (Data Breach) ಮತ್ತು ಕ್ರೆಡೆನ್ಶಿಯಲ್ ಸ್ಟಫಿಂಗ್ ಅಪಾಯಗಳು",
+    "description_en": "Attackers use email-password pairs leaked from third-party data breaches to break into banking, shopping, and email accounts where users reused the same password.",
+    "description_kn": "ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಡೇಟಾ ಸೋರಿಕೆಯಿಂದ ಪಡೆದ ಇಮೇಲ್-ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ಬಳಸಿ, ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವವರ ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಇಮೇಲ್ ಖಾತೆಗಳಿಗೆ ದಾಳಿಕೋರರು ಪ್ರವೇಶಿಸುತ್ತಿದ್ದಾರೆ.",
+    "category": "Data Breaches",
+    "severity": "Medium",
+    "published_date": "2025-10-12",
+    "source": "CISA / HaveIBeenPwned",
+    "url": "https://www.cisa.gov/",
+    "precautions_en": [
+      "Never reuse the same password across multiple websites.",
+      "Use a reputable password manager to generate strong passwords.",
+      "Enable Multi-Factor Authentication (MFA) on email and financial accounts."
+    ],
+    "precautions_kn": [
+      "ಬಹು ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಮರುಬಳಕೆ ಮಾಡಬೇಡಿ.",
+      "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ರಚಿಸಲು ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ಬಳಸಿ.",
+      "ಇಮೇಲ್ ಮತ್ತು ಹಣಕಾಸು ಖಾತೆಗಳಲ್ಲಿ Multi-Factor Authentication (MFA) ಸಕ್ರಿಯಗೊಳಿಸಿ."
+    ],
+    "protect_yourself_en": "1. Check if your email appeared in known breaches at haveibeenpwned.com.\n2. Immediately change passwords on any breached service.\n3. Prefer authenticator apps over SMS OTP where available.",
+    "protect_yourself_kn": "1. haveibeenpwned.com ನಲ್ಲಿ ನಿಮ್ಮ ಇಮೇಲ್ ಸೋರಿಕೆಯಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.\n2. ಸೋರಿಕೆಯಾದ ಯಾವುದೇ ಸೇವೆಯ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ತಕ್ಷಣ ಬದಲಾಯಿಸಿ.\n3. ಸಾಧ್ಯವಾದಲ್ಲಿ SMS OTP ಬದಲಿಗೆ ಆಥೆಂಟಿಕೇಟರ್ ಆ್ಯಪ್ ಬಳಸಿ.",
+    "verified": true
+  }
+]
